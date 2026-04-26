@@ -1,0 +1,36 @@
+/* Brend rəngləri və əsas tənzimləmələr */
+:root {
+    --primary: #2563eb; /* Müasir mavi */
+    --dark: #0f172a;    /* Tünd göy/qara */
+    --accent: #f59e0b;  /* Diqqət çəkən narıncı */
+}
+
+/* Səbət panelinin animasiyası */
+.cart-open { transform: translateX(0%); }
+.cart-closed { transform: translateX(100%); }
+
+/* Şəkillərin standartlaşdırılması */
+.product-img { 
+    object-fit: contain; 
+    height: 220px; 
+    padding: 1.5rem;
+    transition: transform 0.5s ease;
+}
+
+/* Premium Hover Effekti */
+.product-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+/* Scrollbar-ı gizlət (kateqoriyalar üçün) */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Header Qradiyenti */
+.hero-gradient {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
