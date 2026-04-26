@@ -1,10 +1,9 @@
 const products = [
     // --- GPU (Ekran Kartları) ---
-   wAe4DoAOC9J4C1sk1MTI4uLXloJzsAMztzzK4hev2ok6F+9F1fpNEVxhxXEL5zkcppdHyGSne551nNc1occ7HYTt7Vxq6hYYjdeBb5CEtqELFiEEKdSSF7HtcbgAEX2dqEK4PUaIC6VxCgR2yi1TBbLahCpbgQXMG5JLAuIWwjhYNy4AhCdxikkoQkgHYhrDHFRJ2AEhCFcdwGHNSoZnAgA4bkIWoybV0zCwu1RfeMPJUjmrqE6LdgQy5oQhC3KP/2Q==" },
-    { id: 2, name: "ASUS ROG Strix RTX 4080 Super", category: "GPU", price: 3200, image: "https://m.media-amazon.com/images/I/81JmZJh4vyL.jpg" },
-    { id: 3, name: "MSI Ventus 3X RTX 4070 Ti", category: "GPU", price: 1950, image: "https://storage-asset.msi.com/global/picture/product/product_16687528091e249f40b5449deaa29582dd4f0140a7.webp" },
-    { id: 4, name: "Sapphire Pulse RX 7900 XTX", category: "GPU", price: 2100, image: "https://m.media-amazon.com/images/I/81cIjpP-uYL.jpg" },
-    { id: 5, name: "Gigabyte Eagle RTX 4060 Ti", category: "GPU", price: 950, image: "https://static.gigabyte.com/StaticFile/Image/Global/c26fc1f1324abb7ef1865b86cefac9bf/Product/39532" },
+    { id: 1, name: "MSI Ventus 3X RTX 4070 Ti", category: "GPU", price: 1950, image: "https://storage-asset.msi.com/global/picture/product/product_16687528091e249f40b5449deaa29582dd4f0140a7.webp" },
+    { id: 2, name: "MSI Ventus 3X RTX 4070 Ti", category: "GPU", price: 1950, image: "https://storage-asset.msi.com/global/picture/product/product_16687528091e249f40b5449deaa29582dd4f0140a7.webp" },
+    { id: 3, name: "Sapphire Pulse RX 7900 XTX", category: "GPU", price: 2100, image: "https://m.media-amazon.com/images/I/81cIjpP-uYL.jpg" },
+    { id: 4, name: "Gigabyte Eagle RTX 4060 Ti", category: "GPU", price: 950, image: "https://static.gigabyte.com/StaticFile/Image/Global/c26fc1f1324abb7ef1865b86cefac9bf/Product/39532" },
 
     // --- CPU (Prosessorlar) ---
     { id: 6, name: "Intel Core i9-14900K Box", category: "CPU", price: 1280, image: "https://www.intel.com/content/dam/support/us/en/images/processors/97035-img2.png" },
